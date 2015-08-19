@@ -6,10 +6,10 @@
 **afree**
 
  * Article: http://www.ncbi.nlm.nih.gov/pmc/articles/PMC3315314/
+ * website: http://static.vlsci.unimelb.edu.au/kmahmood/afree/
  * code
 
       http://static.vlsci.unimelb.edu.au/kmahmood/EGM2/egm2_v1.zip
 
       http://static.vlsci.unimelb.edu.au/kmahmood/afree/afree_v2.0beta.zip
-
 
