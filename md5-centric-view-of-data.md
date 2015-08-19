@@ -10,10 +10,20 @@ Given an md5 id, what information can we get about it
 
 * PUP-generated data
   * metagenome matches
-     * metagenome id or name
-     * contig id
-     * position (starting, stoping, strand whatever)
+     * genomic address
+        * metagenome id or name
+        * contig id
+        * position (starting, stoping, strand whatever)
+     * _science info_
+        * what is this metagenome?
 
   * isolated genome matches (maybe PUP does not do this)
 
 * non-PUP generated data
+  * for genomic matches 
+    * genomic address
+       * genome or strain id
+       * position (starting, stop, strand etc)
+    * science info
+  * for non-genomic matches
+    * _science info_
