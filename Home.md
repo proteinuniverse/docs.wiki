@@ -16,3 +16,9 @@ Papers
 
 - Broder, A. Z. On the resemblance and containment of documents. In Compression and Complexity of Sequences 1997. Proceedings, 21-29 (IEEE, 1997). URL http://dx.doi.org/10.1109/sequen.1997.666900.
 **This one is a classic paper on ressemblance and containment of documents. Concepts like Jaccard index and minimum hashing are described. One application in that paper is the detection of duplicated and similar documents.**
+
+Design
+=====
+
+- [Table design sheet](https://docs.google.com/spreadsheets/d/1jWFP3zKQSiAUSI9Xtj1obB89txc76gAnLgvtiBbjagU/edit#gid=0)
+
