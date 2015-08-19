@@ -31,3 +31,8 @@ Right now, we are using Accumulo (owner: dan). Accumulo is similar to Cassandra 
 
 Cassandra is also a nice distributed noSQL database. Cassandra has something called CQL which
 is similar to SQL.
+
+Staging
+=======
+
+The commons is accum1. That's where the group works.
