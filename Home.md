@@ -27,4 +27,4 @@ Design
 Database
 ========
 
-
+Right now, we are using Accumulo (owner: dan). Accumulo is similar to Cassandra and HBase (implementations of Google BigTable).
