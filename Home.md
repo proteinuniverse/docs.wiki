@@ -1,5 +1,6 @@
 Welcome to the docs wiki!
 
+The [Accumulo documentation](https://github.com/proteinuniverse/loaders/wiki) is located elsewhere.
 
 The pan-database NR is a union of the
 NR’s from
@@ -21,4 +22,9 @@ Design
 =====
 
 - [Table design sheet](https://docs.google.com/spreadsheets/d/1jWFP3zKQSiAUSI9Xtj1obB89txc76gAnLgvtiBbjagU/edit#gid=0)
+
+
+Database
+========
+
 
