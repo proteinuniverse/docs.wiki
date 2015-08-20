@@ -8,11 +8,14 @@ On celero, in `/bigdata/PUP`, diamond v0.7.9.58
 2. `diamond -k 100,000` run on 1st 1000 sequences from aa to create `xaa.small.m8`
 3. to create scatterplot for comparing afree scores vs diamond values:
  
-  1. `./first-hit.pl < xaa.small.m8 |
+  1. process diamond for joining
 
-      perl -ne 'chomp; ($a,$b,@rest)=split(/\s+/); $a =~ s/..$//; $b =~ s/..$//;  print "$a\_$b @rest\n";' | 
-
-      sort -k1,1 > xaa.small.truncated`
+     `# discard all but first HSP`
+     `./first-hit.pl < xaa.small.m8 | \`
+     `# remove trailing two characters from MD5 ids`
+     `perl -ne 'chomp; ($a,$b,@rst)=split(/\s+/); $a=~s/..$//; $b=~s/..$//; print "$a\_$b @rst\n";' | \` 
+     `# sort for unix join command 
+     `sort -k1,1 > xaa.small.truncated`
 
   2. `join -1 1 -2 1 xaa.small.truncated xaa-x-xaa.afree.joinable > test.joined`
 
