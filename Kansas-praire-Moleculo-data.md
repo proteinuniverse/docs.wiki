@@ -1,0 +1,5 @@
+Soil samples were from three sites in the Konza Prairie Biological Station (KPBS), a Long–Term Ecological Research (LTER) site representative of native tallgrass prairie in the Flint Hills of eastern Kansas.  DNA from all three soil samples was combined and sequenced using Moleculo.
+
+data on accum1: /mnt/soil/Kansas_moleculo/
+
+These are the assembled "long reads" from 384 wells of Moleculo sequencing.  Assembly done with Illumina proprietary software.
