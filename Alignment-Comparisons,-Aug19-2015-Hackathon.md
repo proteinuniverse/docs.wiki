@@ -7,4 +7,7 @@
 
  (This particular implementation is quite slow, which may not be a problem since we will not need to encode protein md5s very often)
 
-2. `diamond` output, like blast output format 7, will report multiple HSPs on separate records, which complicated simple joins.  We decided to accept only the top first 
+2. `diamond` output, like blast output format 7, will report multiple [HSPs](https://en.wikipedia.org/wiki/BLAST#Algorithm) on separate records, which complicated simple joins.  We decided to accept only the top (first) HSP, rather than attempt to merge multiples, because at the end of the day we are most interested in close matches, in which case the top HSP should be the hit.
+
+
+
