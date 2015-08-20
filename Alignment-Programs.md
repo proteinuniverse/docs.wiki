@@ -13,3 +13,7 @@
 
       http://static.vlsci.unimelb.edu.au/kmahmood/afree/afree_v2.0beta.zip
 
+**usearch**
+
+ * Article: http://bioinformatics.oxfordjournals.org/content/26/19/2460.long
+ * website: http://drive5.com/usearch/
