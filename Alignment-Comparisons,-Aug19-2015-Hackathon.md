@@ -28,7 +28,7 @@ On celero, in `/bigdata/PUP`, diamond v0.7.9.58
 
      `./first-hit.pl < xaa.small.m8 | \`
 
-     `# remove trailing two characters from MD5 ids, concatenate first two columns with _`
+     `# remove trailing two characters from MD5 ids, concatenate first two columns with "_"`
 
      `perl -ne 'chomp; ($a,$b,@rst)=split(/\s+/); $a=~s/..$//; $b=~s/..$//; print "$a\_$b @rst\n";' | \` 
 
@@ -42,6 +42,6 @@ On celero, in `/bigdata/PUP`, diamond v0.7.9.58
 
      `join -1 1 -2 1 xaa.small.truncated xaa-x-xaa.afree.joinable > test.joined`
 
-  4)
+  4) Ploting with R:
 
 
