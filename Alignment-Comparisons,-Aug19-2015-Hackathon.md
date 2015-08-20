@@ -12,7 +12,7 @@
 
 2. `diamond` output, like blast output format 7, will report multiple [HSPs](https://en.wikipedia.org/wiki/BLAST#Algorithm) on separate records, which complicated simple joins.  We decided to accept only the top (first) HSP, rather than attempt to merge multiples, because at the end of the day we are most interested in close matches, in which case the top HSP should be the hit we want.
 
-  The script first.pl was created to remove all but top HSP hits.
+  The script first.pl [first.pl](http://github.com/proteinuniverse/docs/Scripts/first-hit.pl) was created to remove all but top HSP hits.
 
 **Procedure**
 
@@ -43,5 +43,4 @@ On celero, in `/bigdata/PUP`, diamond v0.7.9.58
      `join -1 1 -2 1 xaa.small.truncated xaa-x-xaa.afree.joinable > test.joined`
 
   4) Ploting with R:
-
 
