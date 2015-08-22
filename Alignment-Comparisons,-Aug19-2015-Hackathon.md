@@ -14,7 +14,7 @@
 
   The script first.pl [first.pl](http://github.com/proteinuniverse/docs/Scripts/first-hit.pl) was created to remove all but top HSP hits.
 
-  _Update: after some further discussion about concerns of losing good matches, it was decided to examine merged HSPs as well, using a m8->m8 merge program provided by the PNNL team.  (link)_
+  _Update: after some further discussion of concerns about losing good matches, it was decided to examine merged HSPs as well, using a m8->m8 merge program provided by the PNNL team.  (link)_
 
 **Procedure**
 
@@ -48,5 +48,14 @@ On celero, in `/bigdata/PUP`, diamond v0.7.9.58, afree v2.0 beta
 
             join -1 1 -2 1 xaa.small.truncated xaa-x-xaa.afree.joinable > test.joined`
 
-  4) Ploting with R:
+  4. Ploting with R:
+
+            R
+            > test<-read.table( "test.joined" )
+            > png( "diamond_vs_afree.png", width=500, height=400 )
+            > plot( test$V12, test$V2, xlab="AFREE SD Score", ylab="Diamond % id", ylim=c(0,100), xlim=c(0,100) )
+            > dev.off()
+
+     ![diamond score vs afree score scatterplot](https://github.com/proteinuniverse/docs/blob/master/Images/diamond_vs_afree.png)
+
 
