@@ -4,7 +4,7 @@
 
 1. `afree` truncates sequence header id to 30 characters, 2 characters shorter than our 32-character long md5 hex codes.  We noted that other bioinformatics programs have been known to do this, such as `clustal`, its not just a problem with `afree`, so we discussed a way to achieve shorter hash codes.  We considered [base64](https://en.wikipedia.org/wiki/Base64) md5 codes as an alternative, which are 22 characters long, but we were concerned about potential problems down the line with the "+" and "/" characters. 
   
-   We located a general base converter perl library, [Math::Fleximal](http://search.cpan.org/~tilly/Math-Fleximal-0.06/lib/Math/Fleximal.pm), which allows us to convert md5_hex to base 62, giving short and safe md5 codes.  Example, for the same protein sequence
+   We located a general base converter perl library, [Math::Fleximal](http://search.cpan.org/~tilly/Math-Fleximal-0.06/lib/Math/Fleximal.pm), which allows us to convert md5_hex to base 62, giving short and safe md5 codes.  Example, for the same [protein sequence](https://github.com/proteinuniverse/docs/blob/master/Data/example1.fasta),
 
         >UPI0000000001 status=active
         MGAAASIQTTVNTLSERISSKLEQEANASAQTKCDIEIGNFYIRQNHGCNLTVKNMCSAD
@@ -12,6 +12,8 @@
         VVDNKLKIQNVIIDECYGAPGSPTNLEFINTGSSKGNCAIKALMQLTTKATTQIAPKQVA
         GTGVQFYMIVIGVIILAALFMYYAKRMLFTSTNDKIKLILANKENVHWTTYMDTFFRTSP
         MVIATTDMQN
+
+    output from [md5_hex](https://github.com/proteinuniverse/docs/blob/master/Scripts/fasta2md5old) and [Fleximal base62 conversion](https://github.com/proteinuniverse/docs/blob/master/Scripts/fasta2flex)
 
         md5 hex    ef8a186543fe2e2243b5f2c571e8ce69 
         md5 flex   7i0h6t00Bgl4auf6yzNe3f
