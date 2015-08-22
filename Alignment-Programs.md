@@ -1,3 +1,5 @@
+High speed sequence comparison programs being considered for calculating similarity scores for the big all-by-all matrix.
+
 **diamond**
 
  * Article: http://www.nature.com/nmeth/journal/v12/n1/full/nmeth.3176.html
