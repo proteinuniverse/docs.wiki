@@ -2,7 +2,7 @@
 
 **Problems Encountered**
 
-1. `afree` truncates sequence header id to 30 characters, 2 characters shorter than our 32-character long md5 hex codes.  We noted that other bioinformatics programs have been known to do this, such as `clustal`, its not just a problem with `afree`, so we discussed a way to achieve shorter hash codes.  We considered [base64](https://en.wikipedia.org/wiki/Base64) md5 codes as an alternative, 22 characters long, but we were concerned about potential problems down the line with the "+" and "/" characters. 
+1. `afree` truncates sequence header id to 30 characters, 2 characters shorter than our 32-character long md5 hex codes.  We noted that other bioinformatics programs have been known to do this, such as `clustal`, its not just a problem with `afree`, so we discussed a way to achieve shorter hash codes.  We considered [base64](https://en.wikipedia.org/wiki/Base64) md5 codes as an alternative, which are 22 characters long, but we were concerned about potential problems down the line with the "+" and "/" characters. 
   
    We located a general base converter perl library, [Math::Fleximal](http://search.cpan.org/~tilly/Math-Fleximal-0.06/lib/Math/Fleximal.pm), which allows us to convert md5_hex to base 62, giving short and safe md5 codes.  Example:
 
@@ -18,31 +18,35 @@
 
 **Procedure**
 
-On celero, in `/bigdata/PUP`, diamond v0.7.9.58
+On celero, in `/bigdata/PUP`, diamond v0.7.9.58, afree v2.0 beta
 
 1. `afree` used to create `xaa-x-xaa.afree.out`
-2. `diamond -k 100,000` run on 1st 1000 sequences from aa to create `xaa.small.m8`
+2. `diamond -k 100000` run on 1st 1000 sequences from aa to create `xaa.small.m8`
 3. to create scatterplot for comparing afree scores vs diamond values:
  
-  1. process diamond output for joining
+   1. process diamond output for joining, using script [first_hit.pl](https://github.com/proteinuniverse/docs/blob/master/Scripts/first-hit.pl)
 
-     `# discard all but first HSP`
-
-     `./first-hit.pl < xaa.small.m8 | \`
-
-     `# remove trailing two characters from MD5 ids, concatenate first two columns with "_"`
-
-     `perl -ne 'chomp; ($a,$b,@rst)=split(/\s+/); $a=~s/..$//; $b=~s/..$//; print "$a\_$b @rst\n";' | \` 
-
-     `# sort for unix join command`
-
-     `sort -k1,1 > xaa.small.truncated`
+            # unix pipeline
+            #
+            # discard all but first HSP  
+            #
+            ./first-hit.pl < xaa.small.m8 | \
+            #
+            # unix join command will join on one column only, so create one by
+            # removing trailing two characters from MD5 ids in first two columns, 
+            # then concatenating them with "_".
+            #
+            perl -ne 'chomp; ($a,$b,@rst)=split(/\s+/); $a=~s/..$//; $b=~s/..$//; print "$a\_$b @rst\n";' | \
+            #
+            # sort for unix join command
+            #
+            sort -k1,1 > xaa.small.truncated
 
   2. process afree output for join
 
   3. join diamond and afree output on first two columns:
 
-     `join -1 1 -2 1 xaa.small.truncated xaa-x-xaa.afree.joinable > test.joined`
+            join -1 1 -2 1 xaa.small.truncated xaa-x-xaa.afree.joinable > test.joined`
 
   4) Ploting with R:
 
