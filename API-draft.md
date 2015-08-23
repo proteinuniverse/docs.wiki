@@ -6,3 +6,8 @@ _development draft_
 
 ### Protein Metadata calls
  * Query: are there sets of proteins from metagenome calls that Diamond or afree has identified as similar to each other that do not have any similar proteins in UniProt (or other databases of "knowns")
+
+### Miscellaneous References
+
+[MG-RAST API ](http://blog.metagenomics.anl.gov/m5nr-api/)
+
