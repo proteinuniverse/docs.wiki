@@ -70,4 +70,10 @@ On celero, in `/bigdata/PUP`, diamond v0.7.9.58, afree v2.0 beta
 
      ![diamond score vs afree score scatterplot](https://github.com/proteinuniverse/docs/blob/master/Images/diamond_vs_afree.png)
 
+**Discussion**
+
   Compare to figure 3 of [Mahmood et. al. 2012](http://www.ncbi.nlm.nih.gov/pmc/articles/PMC3315314/)
+
+  The near 100 afree SD score with 60% identity diamond identity outlier is a self hit 
+   (insert sequence)
+  Self-test diamond search using the --sensitive option raises the diamond % identity to 95%? (still not 100%)
