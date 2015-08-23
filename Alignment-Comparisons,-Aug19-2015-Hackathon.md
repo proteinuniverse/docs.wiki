@@ -76,4 +76,4 @@ On celero, in `/bigdata/PUP`, diamond v0.7.9.58, afree v2.0 beta
 
   The near 100 afree SD score with 60% identity diamond identity outlier is a self hit 
    (insert sequence)
-  Self-test diamond search using the --sensitive option raises the diamond % identity to 95%? (still not 100%)
+  Self-test diamond search using the --sensitive option raises the diamond % identity to 95%? (still not 100%).  There appears to be an issue with diamond with some alignments.
