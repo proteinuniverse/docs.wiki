@@ -26,7 +26,7 @@
 
   The script first.pl [first.pl](http://github.com/proteinuniverse/docs/Scripts/first-hit.pl) was created to remove all but top HSP hits.
 
-  _Update: after some further discussion of concerns about losing good matches, it was decided to examine merged HSPs as well, using a m8->m8 merge program provided by the PNNL team.  (link)_
+  _Update: after some further discussion of concerns about losing good matches, it was decided to examine merged HSPs as well, using a m8->m8 merging program [stitch](https://github.com/proteinuniverse/pipeline/tree/master/stitch) provided by the PNNL team.  [described here](https://github.com/proteinuniverse/pipeline)
 
 **Procedure**
 
