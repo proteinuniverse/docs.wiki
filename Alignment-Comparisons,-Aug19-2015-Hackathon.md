@@ -123,3 +123,4 @@ On celero, in `/bigdata/PUP`, diamond v0.7.9.58, afree v2.0 beta
         > plot( fd1000$V2, fd1000$V12,xlab="Diamond %id",ylab="Blast % id",main="FD 1000")
         > dev.off()
 
+![Blast vs Diamond % identity scatterplot](https://github.com/proteinuniverse/docs/blob/master/Images/blast_vs_diamond.png)
