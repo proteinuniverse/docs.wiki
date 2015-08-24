@@ -124,3 +124,45 @@ On celero, in `/bigdata/PUP`, diamond v0.7.9.58, afree v2.0 beta
         > dev.off()
 
     ![Blast vs Diamond % identity scatterplot](https://github.com/proteinuniverse/docs/blob/master/Images/blast_vs_diamond.png)
+
+**Comparison of Diamond and Blast vs afree**
+
+1. Procedure
+
+        #
+        # diamond and blast vs afree.  Here we run into the agree 30 character cutoff
+        # problem again.   First truncate sequence names to 30 chars
+        #
+        perl -ne ‘($a,$b,@rst)=split(/\s+/); $a=substr($a,0,30); $b=substr($b,0,30); print “$a $b @rst\n”;’ fd.1000.blast.first  >fd.1k.blast.first
+        #
+        perl -ne ‘($a,$b,@rst)=split(/\s+/); $a=substr($a,0,30); $b=substr($b,0,30); print “$a $b @rst\n”;’ fd.1000.diamond.first  >fd.1k.diamond.first
+        #
+        perl -ne ‘($a,$b,@rst)=split(/\s+/); print “$a\_$b @rst\n”;’ fd.1k.blast.first | sort -k1,1 >fd.1k.blast.joinable
+        #
+        perl -ne ‘($a,$b,@rst)=split(/\s+/); print “$a\_$b @rst\n”;’ fd.1k.diamond.first | sort -k1,1 >fd.1k.diamond.joinable
+        #
+        # reformat afree output for join
+        #
+        awk '{print $1"_"$2, $3, $4, $5, $6, $7, $8, $9, $10, $11, $12}' fd.1k.diamond.first |\
+            sort -k1,1 > fd.1k.diamond.joinable
+        #
+        sort fd.1k.afree.out | uniq | awk '{print $1"_"$2, $3}' | sort -k1,1 > fd.1k.afree.joinable
+        #
+        # lastly, do the joins
+        #
+        join -1 1 -2 1 fd.1k.afree.joinable fd.1k.blast.joinable > fd.1k.afree.blast
+        join -1 1 -2 1 fd.1k.afree.joinable fd.1k.diamond.joinable > fd.1k.afree.diamond
+
+2. Plot with R
+
+        R
+        > fd_afree_blast <- read.table("fd.1k.afree.blast")
+        > fd_afree_diamond <- read.table("fd.1k.afree.diamond")
+
+        > plot( fd_afree_diamond$V2, fd_afree_diamond$V3,
+                main="FD 1000",xlim=c(0,100),ylim=c(0,100),
+                xlab="afree SD score",ylab="Diamond % id")
+
+        > plot( fd_afree_blast$V2, fd_afree_blast$V3,
+                main="FD 1000",xlim=c(0,100),ylim=c(0,100),
+                xlab="afree SD score",ylab="Blast % id")
