@@ -1,5 +1,9 @@
 ### First test of small sample of `diamond` output vs `afree`
 
+---
+
+### Day 1
+
 **Problems Encountered**
 
 1. `afree` truncates sequence header id to 30 characters, 2 characters shorter than our 32-character long md5 hex codes.  We noted that other bioinformatics programs have been known to do this, such as `clustal`, its not just a problem with `afree`, so we discussed a way to achieve shorter hash codes.  We considered [base64](https://en.wikipedia.org/wiki/Base64) md5 codes as an alternative, which are 22 characters long, but we were concerned about potential problems down the line with the "+" and "/" characters. 
@@ -77,3 +81,45 @@ On celero, in `/bigdata/PUP`, diamond v0.7.9.58, afree v2.0 beta
   The near 100 afree SD score with 60% identity diamond identity outlier is a self hit 
    (insert sequence)
   Self-test diamond search using the --sensitive option raises the diamond % identity to 95%? (still not 100%).  There appears to be an issue with diamond with some alignments.
+
+---
+
+### Day 2
+
+**Comparison of Diamond and Blast % identity**
+
+1. Procedure
+
+
+        # diamond versus blast
+        #
+        # first we process blast output for unix join command
+        #
+        # remove all but first HSPs
+        #
+        ./first-hit.pl fd.1000.blast.m8 >fd.1000.blast.first
+        #
+        # concatenate first two columns into one, and sort on that for unix join
+        #
+        perl -ne ‘($a,$b,@rst)=split(/\s+/); print “$a\_$b @rst\n”;’ fd.1000.blast.first |\
+            sort -k1,1 >fd.1000.blast.joinable
+        #
+        # repeat for diamond output
+        #
+        ./first-hit.pl fd.1000.diamond.m8 >fd.1000.diamond.first
+        #
+        perl -ne ‘($a,$b,@rst)=split(/\s+/); print “$a\_$b @rst\n”;’ fd.1000.diamond.first |\
+            sort -k1,1 >fd.1000.diamond.joinable
+        #
+        # now do the join
+        #
+        join -1 1 -2 1 fd.1000.diamond.joinable fd.1000.blast.joinable >fd.1000.joined
+
+2. plot with R
+
+        R
+        > fd1000<- read.table("fd.1000.joined")
+        > png( “blast_vs_diamond.png”, width=500, height=400)
+        > plot( fd1000$V2, fd1000$V12,xlab="Diamond %id",ylab="Blast % id",main="FD 1000")
+        > dev.off()
+
