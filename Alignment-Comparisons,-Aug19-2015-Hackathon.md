@@ -159,10 +159,15 @@ On celero, in `/bigdata/PUP`, diamond v0.7.9.58, afree v2.0 beta
         > fd_afree_blast <- read.table("fd.1k.afree.blast")
         > fd_afree_diamond <- read.table("fd.1k.afree.diamond")
 
+        > plot( fd_afree_blast$V2, fd_afree_blast$V3,
+                main="FD 1000",xlim=c(0,100),ylim=c(0,100),
+                xlab="afree SD score",ylab="Blast % id")
+
         > plot( fd_afree_diamond$V2, fd_afree_diamond$V3,
                 main="FD 1000",xlim=c(0,100),ylim=c(0,100),
                 xlab="afree SD score",ylab="Diamond % id")
 
-        > plot( fd_afree_blast$V2, fd_afree_blast$V3,
-                main="FD 1000",xlim=c(0,100),ylim=c(0,100),
-                xlab="afree SD score",ylab="Blast % id")
+
+![blast % identity vs afree scatterplot](https://github.com/proteinuniverse/docs/blob/master/Images/blast_vs_afree.f1k.png)
+
+![diamond % identity vs afree scatterplot](https://github.com/proteinuniverse/docs/blob/master/Images/diamond_vs_afree.f1k.png)
