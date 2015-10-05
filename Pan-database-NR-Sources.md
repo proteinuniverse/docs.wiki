@@ -3,9 +3,9 @@ The sequence homology service is based on a pan-database NR. The pan-database NR
 The public NR sources include:
 
 1)  UniParc
-<add more>
+    (add more)
 
 The assembled public metagenome sources include:
 
-1) MG-RAST
-<add more>
+1)  MG-RAST
+    (add more)
