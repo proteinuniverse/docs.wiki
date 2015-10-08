@@ -1,5 +1,8 @@
 **Three subsets in NR.BLOCKS**
 
+        #  NR UniParc
+        84196742
+
         #  get samples of both metagenomes first
         cat ../NR.BLOCKS/bp.*.flex.md5.fa | numseqs
         966013
