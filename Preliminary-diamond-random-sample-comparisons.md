@@ -26,7 +26,7 @@
 ![]( https://github.com/proteinuniverse/docs/blob/master/Images/nruni_counts.png)
 
         celero UniDiamondTests: wc -l *.counts
-          61344 bp.nruni.counts
-          74494 kpm.nruni.counts
-          98540 nruni.nruni.counts
+          218,953,739 bp.nruni.counts
+          421,573,967 kpm.nruni.counts
+          823,705,848 nruni.nruni.counts
 
