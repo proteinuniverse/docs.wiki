@@ -1,3 +1,5 @@
+
+
 **Three subsets in NR.BLOCKS**
 
         #  NR UniParc
@@ -15,8 +17,12 @@
 **100,000 BP metagenome vs NR UniParc**
 
         Min. 1st Qu.  Median    Mean 3rd Qu.    Max. 
-
-
-https://github.com/proteinuniverse/docs/blob/master/Images/bp_counts.png
-
            1      29     400    3569    2930  208800 
+
+
+
+![]( https://github.com/proteinuniverse/docs/blob/master/Images/bp_counts.png)
+![]( https://github.com/proteinuniverse/docs/blob/master/Images/kpm_counts.png)
+![]( https://github.com/proteinuniverse/docs/blob/master/Images/nruni_counts.png)
+
+
