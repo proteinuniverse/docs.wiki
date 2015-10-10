@@ -21,6 +21,7 @@ Filtering of the resulting assembled contigs is done using the `filter_megahit_c
 **Gene Callers and Parameters**
 
 Gene calling is done with the following scripts
+
 `cmd.prodigal /path/to/contigs.fa`
 
 Gene calling with prodigal uses the following parameters:
