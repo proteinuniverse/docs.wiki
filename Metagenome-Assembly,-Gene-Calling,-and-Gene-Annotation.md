@@ -22,10 +22,10 @@ Filtering of the resulting assembled contigs is done using the `filter_megahit_c
 
 Gene calling with prodigal uses the following parameters:
 `# call partials`
-`/home/brettin/prodigal.v2_50/prodigal -i .//final.contigs.fa -o .//final.contigs.coords.gff -a .//final.contigs.2nd.faa -f gff -p meta`
+`/home/brettin/prodigal.v2_50/prodigal -i $1/final.contigs.fa -o $1/final.contigs.coords.gff -a $1/final.contigs.2nd.faa -f gff -p meta`
 
 `# don't call partials`
-`# /home/brettin/prodigal.v2_50/prodigal -i .//final.contigs.fa -o .//final.contigs.coords.gff -a .//final.contigs.2nd.faa -f gff -p meta -c -c`
+`# /home/brettin/prodigal.v2_50/prodigal -i $1/final.contigs.fa -o $1/final.contigs.coords.gff -a $1/final.contigs.2nd.faa -f gff -p meta -c -c`
 
 
 Format Specifications for Contig definition lines and Gene definition lines.
