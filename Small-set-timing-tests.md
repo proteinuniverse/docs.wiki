@@ -49,3 +49,26 @@ Diamond
 
           time diamond view -a bigself.1 -o bigself.1.m8
           8.920u 0.248s 0:06.12 149.6%	0+0k 0+330368io 0pf+0w
+
+
+***
+
+on Golgi  /scratch/mccorkle/TimingTests
+10,000 sequences
+
+          time diamond makedb --in nruni.samp.1.aaa.fa -d nruni.samp.1.aaa.fa 
+          1.548u 0.036s 0:00.32 490.6%	0+0k 0+45672io 0pf+0w
+
+          time diamond blastp -k1000000 -d nruni.samp.1.aaa.fa -q nruni.samp.1.aaa.fa -a self.1 -t xxx
+          25.944u 16.552s 0:05.51 771.1%	0+0k 472+13736io 5pf+0w
+
+100,000 sequences
+
+          time diamond makedb --in nruni.samp.1 -d nruni.samp.1
+          19.572u 0.092s 0:03.00 655.3%	0+0k 0+114480io 0pf+0w
+
+          time diamond blastp -k1000000 -d nruni.samp.1 -q nruni.samp.1 -a bigself.1 -t xxx
+          591.304u 17.200s 1:17.41 786.0%	0+0k 0+873496io 0pf+0w
+
+          time diamond blastp -k1000000 -d nruni.samp.1 -q one.fasta -a bigself.1 -t xxx
+          34.960u 15.744s 0:06.62 765.8%	0+0k 0+48io 0pf+0w
