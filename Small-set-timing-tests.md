@@ -24,4 +24,8 @@ BlastP:
           Adding sequences from FASTA; added 10000 sequences in 0.306596 seconds.
           0.308u 0.000s 0:00.31 96.7%	0+0k 424+7072io 2pf+0w
 
+          time blastp -db nruni.samp.1.aaa -query nruni.samp.1.aaa.fa -outfmt 7 > yyy
+          439.880u 0.176s 7:20.31 99.9%	0+0k 1912+28696io 11pf+0w
 
+          time blastp -db nruni.samp.1.aaa -query nruni.samp.1.aab.fa -outfmt 7 > yyy
+          475.956u 0.212s 7:56.67 99.8%	0+0k 4936+25080io 40pf+0w
