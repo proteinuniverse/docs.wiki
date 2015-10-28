@@ -1,7 +1,27 @@
 Celero   /bigdata/PUP/TimingTests
 
+Diamond:
+
           time diamond makedb --in nruni.samp.1.aaa.fa -d nruni.samp.1.aaa
           1.120u 0.028s 0:00.60 190.0%	0+0k 0+45672io 0pf+0w
 
           time diamond blastp -k1000000 -d nruni.samp.1.aaa -q nruni.samp.1.aaa.fa -a self.1 -t xxx
           18.696u 11.512s 0:12.19 247.7%	0+0k 0+13736io 0pf+0w
+
+          time diamond blastp -k1000000 -d nruni.samp.1.aaa -q nruni.samp.1.aab.fa -a self.1 -t xxx
+          14.052u 11.452s 0:10.42 244.7%	0+0k 464+9992io 4pf+0w
+
+BlastP:
+
+          time makeblastdb -in nruni.samp.1.aaa.fa -dbtype prot -out nruni.samp.1.aaa
+          Building a new DB, current time: 10/28/2015 10:33:26
+          New DB name:   nruni.samp.1.aaa
+          New DB title:  nruni.samp.1.aaa.fa
+          Sequence type: Protein
+          Keep Linkouts: T
+          Keep MBits: T
+          Maximum file size: 1073741824B
+          Adding sequences from FASTA; added 10000 sequences in 0.306596 seconds.
+          0.308u 0.000s 0:00.31 96.7%	0+0k 424+7072io 2pf+0w
+
+
