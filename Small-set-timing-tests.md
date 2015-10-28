@@ -1,5 +1,7 @@
 Celero   /bigdata/PUP/TimingTests
 
+10,000 sequences self
+
 Diamond:
 
           time diamond makedb --in nruni.samp.1.aaa.fa -d nruni.samp.1.aaa
@@ -10,6 +12,11 @@ Diamond:
 
           time diamond blastp -k1000000 -d nruni.samp.1.aaa -q nruni.samp.1.aab.fa -a self.1 -t xxx
           14.052u 11.452s 0:10.42 244.7%	0+0k 464+9992io 4pf+0w
+
+   convert to ascii
+
+          time diamond view -a self.1.daa -o self.1.m8
+          0.176u 0.008s 0:00.20 85.0%	0+0k 0+5520io 0pf+0w
 
 BlastP:
 
@@ -29,3 +36,16 @@ BlastP:
 
           time blastp -db nruni.samp.1.aaa -query nruni.samp.1.aab.fa -outfmt 7 > yyy
           475.956u 0.212s 7:56.67 99.8%	0+0k 4936+25080io 40pf+0w
+
+100,000 sequences self
+
+Diamond
+
+          time diamond makedb --in nruni.samp.1 -d nruni.samp.1
+          13.464u 0.068s 0:05.14 263.0%	0+0k 0+114480io 0pf+0w
+
+          time diamond blastp -k1000000 -d nruni.samp.1 -q nruni.samp.1 -a bigself.1 -t xxx
+          477.076u 15.152s 2:57.60 277.1%	0+0k 0+873928io 0pf+0w
+
+          time diamond view -a bigself.1 -o bigself.1.m8
+          8.920u 0.248s 0:06.12 149.6%	0+0k 0+330368io 0pf+0w
