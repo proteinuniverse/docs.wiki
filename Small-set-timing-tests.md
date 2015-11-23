@@ -87,3 +87,6 @@ Mem req estimate:
 Disk output estimate:
 100K X 100K runs is 1,000,000 jobs at 162MB (m8 output) per job would produce: 162 x 10 ^ 12 162 TB
 100K x 100K runs is 1,000,000 jobs at 388MB (binary output) per job would produce: 388 x 10 ^ 12 388 TB
+Compression will be approximate 162 TB to 60 TB
+Job is make_diamomd_db | diamond blastp | diamond view | stitch | gzip
+
