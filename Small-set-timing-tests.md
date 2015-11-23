@@ -72,3 +72,18 @@ on Golgi  /scratch/mccorkle/TimingTests
 
           time diamond blastp -k1000000 -d nruni.samp.1 -q one.fasta -a bigself.1 -t xxx
           34.960u 15.744s 0:06.62 765.8%	0+0k 0+48io 0pf+0w
+
+
+Proposing (Estimates):
+
+1M sequence blocks
+1M x 1M run will take about an hour on a beagle node (32 cores) (set wall time to 6hrs)
+We anticipate 10,000 1M x 1M runs (jobs)
+10,000 Node hours
+
+Mem req estimate:
+1M sequence diamond db = 500M
+
+Disk output estimate:
+100K X 100K runs is 1,000,000 jobs at 162MB (m8 output) per job would produce: 162 x 10 ^ 12 162 TB
+100K x 100K runs is 1,000,000 jobs at 388MB (binary output) per job would produce: 388 x 10 ^ 12 388 TB
