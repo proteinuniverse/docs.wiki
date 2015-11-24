@@ -2,8 +2,6 @@ The sequence homology service is based on a pan-database NR. The pan-database NR
 
 The public NR sources:
 
-* sequences retrieved on 11/23/2015.
-
 1. CoreSEED: 3284158
 1. Ensebl_Plants: 1593653
 1. KBase_NR: 50070327
@@ -12,6 +10,7 @@ The public NR sources:
 1. Phytozome: 1793798
 1. UniParc: 95179356
 
+* Sequences retrieved on 11/23/2015.
 * 350404763 Total proteins
 * 107921788 Unique protein sequences in MD5NR
 
