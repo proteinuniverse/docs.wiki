@@ -94,5 +94,13 @@ Job is make_diamomd_db | diamond blastp | diamond view | stitch | gzip
 
 Diamond:
 
+ On Celero, /bigdata/PUP/UniDiamondTests
+
+        time diamond makedb --in  nruni.million.samp.1.fasta -d nruni.million.samp.1
+        136.336u 7.632s 0:38.83 370.7%	0+0k 16+771040io 0pf+0w
+
         diamond blastp -k10000000 -d nruni.million.samp.1 -q nruni.million.samp.1.fasta -a bigself.million.1 -t xxx &
         (approximately 1 hour 45 minutes)
+
+        
+
