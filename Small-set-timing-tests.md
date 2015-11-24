@@ -90,6 +90,8 @@ Disk output estimate:
 Compression will be approximate 162 TB to 60 TB
 Job is make_diamomd_db | diamond blastp | diamond view | stitch | gzip
 
+***
+
 1,000,000 sequences
 
 Diamond:
