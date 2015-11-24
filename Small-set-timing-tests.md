@@ -90,3 +90,9 @@ Disk output estimate:
 Compression will be approximate 162 TB to 60 TB
 Job is make_diamomd_db | diamond blastp | diamond view | stitch | gzip
 
+1,000,000 sequences
+
+Diamond:
+
+        diamond blastp -k10000000 -d nruni.million.samp.1 -q nruni.million.samp.1.fasta -a bigself.million.1 -t xxx &
+        (approximately 1 hour 45 minutes)
