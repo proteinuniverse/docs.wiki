@@ -2,13 +2,13 @@ The sequence homology service is based on a pan-database NR. The pan-database NR
 
 The public NR sources include:
 
-1 UniParc
-2 NCBI NR
-3 PATRIC
-4 KBase V5
-5 Core SEED
-6 Phytozome
-7 Ensembl Plants
+1. UniParc
+1. NCBI NR
+1. PATRIC
+1. KBase V5
+1. Core SEED
+1. Phytozome
+1. Ensembl Plants
 
 
 The assembled public metagenome sources include:
