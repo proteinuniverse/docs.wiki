@@ -104,5 +104,16 @@ Diamond:
         diamond blastp -k10000000 -d nruni.million.samp.1 -q nruni.million.samp.1.fasta -a bigself.million.1 -t xxx &
         (approximately 1 hour 45 minutes)
 
-        
+        time diamond view -a bigself.million.1 -o bigself.million.1.m8
+        628.896u 65.240s 5:54.11 196.0%	0+0k 60034168+25200016io 12pf+0w
+
+sizes
+
+         348M nruni.million.samp.1.fasta
+         377M nruni.million.samp.1.dmnd
+          29G bigself.million.1.daa
+          13G bigself.million.1.m8
+
+
+
 
