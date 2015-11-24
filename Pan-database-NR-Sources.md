@@ -12,6 +12,8 @@ The public NR sources:
 1. Phytozome: 1793798
 1. UniParc: 95179356
 
+* 350404763 Total proteins
+* 107921788 Unique protein sequences in MD5NR
 
 The assembled public metagenome sources include:
 
