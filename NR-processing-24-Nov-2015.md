@@ -28,6 +28,6 @@ md5.tab files were then awk'ed to produce md5-sequence only
          819.732u 28.448s 14:24.08 98.1%	0+0k 17090480+69101008io 0pf+0w
 
 
-wc -l UniParc.md5.tab UniParc.md5.seq 
-   95179356 UniParc.md5.tab
-   95179356 UniParc.md5.seq
+         wc -l UniParc.md5.tab UniParc.md5.seq 
+         95179356 UniParc.md5.tab
+         95179356 UniParc.md5.seq
