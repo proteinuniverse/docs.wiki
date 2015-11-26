@@ -1,7 +1,17 @@
 Celero /bigdata/PUP/MASTER_NRDB/fasta
 
-Using modified version of use_md5.pl from proteinuniverse fork of kbase/homology_service
-create input file of files to be processed.   
+Using modified version of [use_md5.pl](https://github.com/proteinuniverse/homology_service/blob/master/scripts/use_md5.pl)  from [proteinuniverse fork](https://github.com/proteinuniverse/homology_service) of kbase/homology_service
+
+create input file of files to be processed, tab separated table, two columns, source and file
+
+         CoreSEED	CoreSEED.faa
+         Ensebl_Plants	Ensebl_Plants.faa
+         KBase_NR	KBase_NR.faa
+         NCBI_NR		NCBI_NR.faa
+         patric		patric.faa
+         Phytozome	Phytozome.faa
+         UniParc		UniParc.faa
+   
 
 Create an input file (this was actually done in stages) containing
 
