@@ -1,3 +1,26 @@
+**Reprocessing 3 Dec 2015**
+
+Celero /bigdata/PUP/MASTER_PROCESSING/PASS2
+
+1.  starting with .md5.tab and .md5.seq files re-generated 27,28 Nov 2015
+
+   (bug fixed in use_md5.pl that left one flex md5 id in at the end of each file)
+
+
+2. removing (vetoing) weird sequences identified with non-alphabetic characters
+
+   (Relying on previously generated lists MASTER_PROCESSING/Weirds/*.{faa,md5} )
+
+   _(note: discovered that most of the Phytozome weird sequences had more than one * at end.  Still discarding these)_
+
+        ./veto_md5 ../Weirds/Phytozome.weirds.md5 ../../MASTER_NRDB/fasta/Phytozome.md5.tab > Phytozome.filtered.md5.tab
+
+
+
+
+
+***
+24 Nov 2015
 Celero /bigdata/PUP/MASTER_NRDB/fasta
 
 Using modified version of [use_md5.pl](https://github.com/proteinuniverse/homology_service/blob/master/scripts/use_md5.pl)  from [proteinuniverse fork](https://github.com/proteinuniverse/homology_service) of kbase/homology_service
