@@ -13,10 +13,11 @@ Celero /bigdata/PUP/MASTER_PROCESSING/PASS2
 
    _(note: discovered that most of the Phytozome weird sequences had more than one * at end.  Still discarding these)_
 
-        ./veto_md5 ../Weirds/Phytozome.weirds.md5 ../../MASTER_NRDB/fasta/Phytozome.md5.tab > Phytozome.filtered.md5.tab
+        foreach g ( CoreSEED KBase_NR NCBI_NR patric Phytozome UniParc )
+            ./veto_md5 ../Weirds/$g.weirds.md5 ../../MASTER_NRDB/fasta/$g.md5.tab > $g.filtered.md5.tab
+            end
 
-
-
+         parallel './veto_md5 ../Weirds/{}.weirds.md5 ../../MASTER_NRDB/fasta/{}.md5.seq > {}.filtered.md5.seq' ::: CoreSEED KBase_NR NCBI_NR patric Phytozome UniParc
 
 
 ***
