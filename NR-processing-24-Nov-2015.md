@@ -24,6 +24,8 @@ Celero /bigdata/PUP/MASTER_PROCESSING/PASS2
    /bigdata/PUP/MEGAHIT
 
          ../use_md5.pl -i mgm_input_list > & capture.out &
+         153.528u 11.748s 4:31.49 60.8%	0+0k 14560280+18252352io 17pf+0w
+
 
          find . -name final.contigs.gene_calls.md5.tab -exec awk -F"\t" '{print $1"\t"$4}' '{}' \; > all_mgm.md5.seq &
 
