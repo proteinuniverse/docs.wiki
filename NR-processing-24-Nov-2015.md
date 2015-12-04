@@ -31,7 +31,17 @@ Celero /bigdata/PUP/MASTER_PROCESSING/PASS2
 
    /bigdata/PUP/MASTER_PROCESSING
 
-         sort -k1,1 --parallel=8 --buffer-size=500M -T tmp ../MASTER_NRDB/fasta/*.md5.seq ../MEGAHIT/all_mgm.md5.seq >all.sorted.md5.seq
+         time sort --parallel=8 --buffer-size=500M -T tmp ../MASTER_NRDB/fasta/{CoreSEED,Ensebl_Plants,KBase_NR,NCBI_NR,patric,Phytozome,UniParc}.md5.seq ../MEGAHIT/all_mgm.md5.seq >all.sorted.md5.seq
+         2836.432u 495.504s 39:37.88 140.1%	0+0k 908378568+959421240io 1pf+0w
+
+         time uniq all.sorted.md5.seq >all.sorted.nr.md5.seq
+         336.512u 65.996s 7:29.73 89.4%	0+0k 117851304+85215832io 1pf+0w
+
+         wc -l all.sorted.md5.seq
+         376,912,399 all.sorted.md5.seq
+
+         wc -l all.sorted.nr.md5.seq 
+         128,199,409 all.sorted.nr.md5.seq
 
 
 ***
