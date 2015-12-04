@@ -19,6 +19,20 @@ Celero /bigdata/PUP/MASTER_PROCESSING/PASS2
 
          parallel './veto_md5 ../Weirds/{}.weirds.md5 ../../MASTER_NRDB/fasta/{}.md5.seq > {}.filtered.md5.seq' ::: CoreSEED KBase_NR NCBI_NR patric Phytozome UniParc
 
+3. reprocessing metagenomes
+
+   /bigdata/PUP/MEGAHIT
+
+         ../use_md5.pl -i mgm_input_list > & capture.out &
+
+         find . -name final.contigs.gene_calls.md5.tab -exec awk -F"\t" '{print $1"\t"$4}' '{}' \; > all_mgm.md5.seq &
+
+4. creation of NR file 
+
+   /bigdata/PUP/MASTER_PROCESSING
+
+         sort -k1,1 --parallel=8 --buffer-size=500M -T tmp ../MASTER_NRDB/fasta/*.md5.seq ../MEGAHIT/all_mgm.md5.seq >all.sorted.md5.seq
+
 
 ***
 24 Nov 2015
