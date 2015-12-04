@@ -28,6 +28,7 @@ Celero /bigdata/PUP/MASTER_PROCESSING/PASS2
 
 
          find . -name final.contigs.gene_calls.md5.tab -exec awk -F"\t" '{print $1"\t"$4}' '{}' \; > all_mgm.md5.seq &
+         191.412u 6.028s 3:20.56 98.4%	0+0k 896+10019520io 2pf+0w
 
 4. creation of NR file 
 
