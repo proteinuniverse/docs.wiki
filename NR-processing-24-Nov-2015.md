@@ -13,11 +13,12 @@ Celero /bigdata/PUP/MASTER_PROCESSING/PASS2
 
    _(note: discovered that most of the Phytozome weird sequences had more than one * at end.  Still discarding these)_
 
-        foreach g ( CoreSEED KBase_NR NCBI_NR patric Phytozome UniParc )
-            ./veto_md5 ../Weirds/$g.weirds.md5 ../../MASTER_NRDB/fasta/$g.md5.tab > $g.filtered.md5.tab
-            end
+         foreach g ( CoreSEED Ensebl_Plants KBase_NR NCBI_NR patric Phytozome UniParc )
+             ./veto_md5 ../Weirds/$g.weirds.md5 ../../MASTER_NRDB/fasta/$g.md5.tab > $g.filtered.md5.tab
+             awk -F"\t" '{print $1,$4}' $g.filtered.md5.tab >$g.filtered.md5.seq
+             end
+         393.836u 153.200s 10:25.50 87.4%	0+0k 279327312+338291784io 23pf+0w
 
-         parallel './veto_md5 ../Weirds/{}.weirds.md5 ../../MASTER_NRDB/fasta/{}.md5.seq > {}.filtered.md5.seq' ::: CoreSEED KBase_NR NCBI_NR patric Phytozome UniParc
 
 3. reprocessing metagenomes
 
@@ -32,10 +33,10 @@ Celero /bigdata/PUP/MASTER_PROCESSING/PASS2
 
 4. creation of NR file 
 
-   /bigdata/PUP/MASTER_PROCESSING
+   /bigdata/PUP/MASTER_PROCESSING/PASS2
 
-         time sort --parallel=8 --buffer-size=500M -T tmp ../MASTER_NRDB/fasta/{CoreSEED,Ensebl_Plants,KBase_NR,NCBI_NR,patric,Phytozome,UniParc}.md5.seq ../MEGAHIT/all_mgm.md5.seq >all.sorted.md5.seq
-         2836.432u 495.504s 39:37.88 140.1%	0+0k 908378568+959421240io 1pf+0w
+         time sort --parallel=4 --buffer-size=500M -T tmp  {CoreSEED,Ensebl_Plants,KBase_NR,NCBI_NR,patric,Phytozome,UniParc}.filtered.md5.seq ../../MEGAHIT/all_mgm.md5.seq >all.sorted.md5.seq
+         xxx2836.432u 495.504s 39:37.88 140.1%	0+0k 908378568+959421240io 1pf+0w
 
          time uniq all.sorted.md5.seq >all.sorted.nr.md5.seq
          336.512u 65.996s 7:29.73 89.4%	0+0k 117851304+85215832io 1pf+0w
