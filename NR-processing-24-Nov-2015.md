@@ -36,16 +36,16 @@ Celero /bigdata/PUP/MASTER_PROCESSING/PASS2
    /bigdata/PUP/MASTER_PROCESSING/PASS2
 
          time sort --parallel=4 --buffer-size=500M -T tmp  {CoreSEED,Ensebl_Plants,KBase_NR,NCBI_NR,patric,Phytozome,UniParc}.filtered.md5.seq ../../MEGAHIT/all_mgm.md5.seq >all.sorted.md5.seq
-         xxx2836.432u 495.504s 39:37.88 140.1%	0+0k 908378568+959421240io 1pf+0w
+         2661.196u 465.884s 37:22.07 139.4%	0+0k 974385840+977594232io 1pf+0w
 
          time uniq all.sorted.md5.seq >all.sorted.nr.md5.seq
-         336.512u 65.996s 7:29.73 89.4%	0+0k 117851304+85215832io 1pf+0w
+         336.256u 71.420s 7:07.56 95.3%	0+0k 256938072+85203848io 1pf+0w
 
          wc -l all.sorted.md5.seq
-         376,912,399 all.sorted.md5.seq
+         376,902,336 all.sorted.md5.seq
 
          wc -l all.sorted.nr.md5.seq 
-         128,199,409 all.sorted.nr.md5.seq
+         128,186,968 all.sorted.nr.md5.seq
 
 
 ***
