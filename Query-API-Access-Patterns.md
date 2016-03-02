@@ -40,6 +40,10 @@ At the base level, accessed by md5 only.
 
     get_matches( [ list of md5s ], match_threshold )
 
+    -> [ [query_md5_1, [ matching_md5, match_score_data ],
+                       [ matching_md5, match_score_data ], ...
+         [query_md5_2, [ matching_md5, match_parameters ] ] ... ]
+
   
 
 ### Metadata
