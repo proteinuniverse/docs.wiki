@@ -4,13 +4,13 @@ _trying to move towards a more concrete plan before the BNL hackathon_
 
 ### Definitions, terminology
 
-* sequence - string sequence (not the fasta sequence)
+* sequence - string sequence of amino acids
 * sequence id - a unique identifier for each fasta sequence input.   _i.e._ from header from fasta sequence file
 * md5 - hexadecimal md5 computed from protein sequence, all caps and all whitespace and trailing stop removed
 * source_type - _i.e._ "reference", "isolate", "metagenome"
      + "reference" - one of several reference databases
-     + "isolate"  - a isolated whole genome assembly 
-     + "metagenome" - ANL processed metagenome
+     + "isolate"  - a isolated whole genome assembly    _implies a known chromosome or contig, position, orientation for gene_
+     + "metagenome" - ANL processed metagenome    _implies a known contig, position, orientation for gene_
 * match_threshold - some to-be-determined low-end match parameters (%id, length, etc)
 * coordinates - nt position of gene in contig or chromosome  (integer >= 0)  - applies to gene start,stop
 * coordinate offset - difference between coordinates of query and result genes (not sure about this - gets complicated with ends)
