@@ -1,6 +1,6 @@
 ## Query API 
 
-_trying to move towards a concrete document before the BNL hackathon_
+_trying to move towards a more concrete plan before the BNL hackathon_
 
 ### Definitions, terminology
 
@@ -12,6 +12,10 @@ _trying to move towards a concrete document before the BNL hackathon_
      + "isolate"  - a isolated whole genome assembly 
      + "metagenome" - ANL processed metagenome
 * match_threshold - some to-be-determined low-end match parameters (%id, length, etc)
+* coordinates - nt position of gene in contig or chromosome  (integer >= 0)  - applies to gene start,stop
+* coordinate offset - difference between coordinates of query and result genes (not sure about this - gets complicated with ends)
+* position rank - integer indicating order of gene in contig or chromosome relative to other genes (> 0)
+* relative rank - difference between ranks (- or +)
 
 ### Basal (low-level) utilities
 
@@ -25,13 +29,13 @@ _trying to move towards a concrete document before the BNL hackathon_
 
         sequence = seq_id_to_seq( seq_id )
 
-        [ seq_id, ... ] = seq_to_seq_id( sequence )
+        [seq_id, ...] = seq_to_seq_id( sequence )
 
 * seq_id - md5 relationship
 
         md5 = seq_id_to_md5( seq_id )
    
-        [ seq_id, ... ] = md5_to_seq_id( md5 )
+        [seq_id, ...] = md5_to_seq_id( md5 )
 
 
 ### Similarity matrix
@@ -44,7 +48,26 @@ At the base level, accessed by md5 only.
                        [ matching_md5, match_score_data ], ...
          [query_md5_2, [ matching_md5, match_parameters ] ] ... ]
 
-  
+(But using md5 to seq_id & sequence mapping functions, higher level versions can accept and return any of these data types)
+Specifying a list of query md5s here because the matrix will be highly parallelized for sure.
 
-### Metadata
+### Sequence neighborhood
+
+(other sequences on the same contig or chromosome)
+
+This only makes sense working with sequence_id at the basal level: an md5 can be shared by different sequences on different contigs/chromosomes with different neighbor sequences.   md5 conversion will have to be handled before and after by the mapping functions.
+
+    [seq_id, ...] = get_co_occurring( seq_id )    # everything on the same contig or chromosome
+
+Do we want coordinates or rank returned as well?  now? or maybe later?
+
+    get_neighbors( seq_id, limit )      # limit is a rank limit, or a coordinate offset (nt) limit?
+
+    return list of seq_ids, with associated position offsets, or rank offsets (for example, -1 to the left, +1 to the right)
+
+These will require queries to get contig/chromosome for particular seq_id.  Not fleshed out yet....
+
+### Other Metadata
+
+Leverage m5nr for this?  Kbase?
 
