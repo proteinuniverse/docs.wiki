@@ -21,6 +21,8 @@ Papers
 Design
 =====
 
+- [Query API draft](https://github.com/proteinuniverse/docs/wiki/Query-API-Access-Patterns)
+
 - [Table design sheet](https://docs.google.com/spreadsheets/d/1jWFP3zKQSiAUSI9Xtj1obB89txc76gAnLgvtiBbjagU/edit#gid=0)
 
 
