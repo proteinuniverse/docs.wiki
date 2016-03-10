@@ -18,7 +18,7 @@ _trying to move towards a more concrete plan before the BNL hackathon_
 * relative rank - difference between ranks (- or +)
 
 **Data schema**
-![data scheme](https://github.com/proteinuniverse/docs/blob/master/Images/data.png)
+![data scheme](https://github.com/proteinuniverse/docs/blob/master/Images/data_schema.png)
 
 ### Basal (low-level) utilities
 
