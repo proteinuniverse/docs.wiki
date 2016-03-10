@@ -17,6 +17,9 @@ _trying to move towards a more concrete plan before the BNL hackathon_
 * position rank - integer indicating order of gene in contig or chromosome relative to other genes (> 0)
 * relative rank - difference between ranks (- or +)
 
+**Data schema**
+![data scheme](https://github.com/proteinuniverse/docs/blob/master/Images/data.png)
+
 ### Basal (low-level) utilities
 
 * sequence - md5 relationship
