@@ -16,6 +16,7 @@ _trying to move towards a more concrete plan before the BNL hackathon_
 * coordinate offset - difference between coordinates of query and result genes (not sure about this - gets complicated with ends)
 * position rank - integer indicating order of gene in contig or chromosome relative to other genes (> 0)
 * relative rank - difference between ranks (- or +)
+* chromosome/contig - unique identifiers for every isolate and metagenome chromosome or contig
 
 **Data schema**
 ![data scheme](https://github.com/proteinuniverse/docs/blob/master/Images/data_schema.png)
