@@ -71,6 +71,10 @@ Do we want coordinates or rank returned as well?  now? or maybe later?
 
 _These will require lower level queries to get contig/chromosome given a seq_id and queries to get all seq_ids on a given chromosome/contig.  Not fleshed out yet...._
 
+    chromosome = get_chromosome( seq_id )
+
+    [ [seq_id, coords, rank], ... ] = get_all_seq_ids( chromosome )
+
 ### Other Metadata
 
 - [Table design sheet](https://docs.google.com/spreadsheets/d/1jWFP3zKQSiAUSI9Xtj1obB89txc76gAnLgvtiBbjagU/edit#gid=0)
