@@ -68,7 +68,7 @@ Do we want coordinates or rank returned as well?  now? or maybe later?
 
     return list of seq_ids, with associated position offsets, or rank offsets (for example, -1 to the left, +1 to the right)
 
-These will require queries to get contig/chromosome for particular seq_id.  Not fleshed out yet....
+_These will require lower level queries to get contig/chromosome given a seq_id and queries to get all seq_ids on a given chromosome/contig.  Not fleshed out yet...._
 
 ### Other Metadata
 
