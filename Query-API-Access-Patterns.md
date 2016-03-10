@@ -69,5 +69,10 @@ These will require queries to get contig/chromosome for particular seq_id.  Not 
 
 ### Other Metadata
 
-Leverage m5nr for this?  Kbase?
+- [Table design sheet](https://docs.google.com/spreadsheets/d/1jWFP3zKQSiAUSI9Xtj1obB89txc76gAnLgvtiBbjagU/edit#gid=0)
 
+Leverage m5nr for this? 
+
+[MG-RAST API ](http://blog.metagenomics.anl.gov/m5nr-api/)
+
+ Kbase?
