@@ -4,12 +4,13 @@ I accidentally deleted this page by trying to click to another.
 
 Plus, feel free to re-post the original post. 
 
-The assembly paper describing this paper has been accepted in mSystems:
+The assembly paper describing this data has been accepted in mSystems:
 Moleculo long-read sequencing facilitates assembly and genomic binning from complex soil metagenomes" by Richard White III, Eric Bottos, Taniya Roy Chowdhury, Jeremy Zucker, Colin Brislawn, Carrie Nicora, Sarah Fansler, Kurt Glaesemann, Kevin Glass, and Janet Jansson [Paper #mSystems00045-16R1]
 
-please feel free to contact me for data. raw937@gmail.com
+please feel free to contact me for data and questions. raw937@gmail.com 
+I have pushed most to the SRA. But, I can also put data here. 
 
-Sorry  
+Sorry for my error.
 
 Here is the original post:
 Soil samples were from three sites in the Konza Prairie Biological Station (KPBS), a Long–Term Ecological Research (LTER) site representative of native tallgrass prairie in the Flint Hills of eastern Kansas. DNA from all three soil samples was combined and sequenced using Moleculo.
@@ -54,42 +55,4 @@ Median=7699, Mode=(6324, 6827, 7277, 7366, 7699, 7787, 7983, 9169) occurs 2 time
 
 Histogram of sequence lengths
 
-Maximum          (Each '*' represents 1 occurrences,
-Bases   Count     '+' represents 1/2 '*')
-4440    1       |*
-4810    2       |**
-5180    0       |
-5550    3       |***
-5920    5       |*****
-6290    14      |**************
-6660    34      |**********************************
-7030    38      |**************************************
-7400    40      |****************************************
-7770    37      |*************************************
-8140    31      |*******************************
-8510    25      |*************************
-8880    21      |*********************
-9250    12      |************
-9620    15      |***************
-9990    10      |**********
-10360   7       |*******
-10730   9       |*********
-11100   4       |****
-11470   3       |***
-11840   3       |***
-12210   4       |****
-12580   2       |**
-12950   1       |*
-13320   2       |**
-13690   0       |
-14060   2       |**
-14430   0       |
-14800   1       |*
-15170   0       |
-15540   1       |*
-15910   1       |*
-16280   0       |
-16650   1       |*
-17020   1       |*
-17390   1       |*
 
